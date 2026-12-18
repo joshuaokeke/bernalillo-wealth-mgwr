@@ -1,0 +1,21 @@
+# Install GDAL and PROJ system libraries before these.
+# environment.yml is the recommended route: the geospatial stack
+# resolves far more reliably through conda-forge.
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+geopandas>=0.14
+shapely>=2.0
+pyproj>=3.5
+fiona>=1.9
+libpysal>=4.9
+esda>=2.5
+spreg>=1.4
+mgwr>=2.2
+mapclassify>=2.6
+contextily>=1.4
+matplotlib>=3.7
+scikit-learn>=1.3
+statsmodels>=0.14
+pypdf>=4.0
+jupyterlab

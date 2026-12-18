@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Spatial Heterogeneity in Household Wealth in Bernalillo County: MGWR analysis code"
+abstract: >-
+  Analysis code for a multiscale geographically weighted regression study of
+  household wealth and locational suitability across 1,714 hexagonal units in
+  Bernalillo County, New Mexico, with covariate-specific bandwidths, adjusted
+  local critical values, sign-reversal detectability analysis and spatially
+  blocked cross-validation.
+type: software
+license: MIT
+authors:
+  - family-names: Okeke
+    given-names: Onyedikachi J.
+    email: ojokeke@txstate.edu
+    affiliation: "Department of Geography and Environmental Studies, Texas State University, San Marcos, TX, USA"
+  - family-names: Abakah
+    given-names: Samuel
+    affiliation: "Department of Geography and Environmental Studies, Texas State University, San Marcos, TX, USA"
+  - family-names: Olofinsao
+    given-names: Tosin E.
+    affiliation: "Department of Economics, University of New Mexico, Albuquerque, NM, USA"
+  - family-names: Nelson
+    given-names: Uloma E.
+    affiliation: "Department of Computer Science and Science Education, New Mexico Highlands University, Las Vegas, NM, USA"
+  - family-names: Oladoyin
+    given-names: Olumide O.
+    affiliation: "Department of Chemical and Biological Engineering, University of New Mexico, Albuquerque, NM, USA"
+  - family-names: Kubuafor
+    given-names: Emmanuel
+    affiliation: "Department of Mathematics and Statistics, University of New Mexico, Albuquerque, NM, USA"
+  - family-names: Baidoo
+    given-names: Dennis
+    affiliation: "Department of Mathematics and Statistics, University of New Mexico, Albuquerque, NM, USA"
+keywords:
+  - multiscale geographically weighted regression
+  - spatial heterogeneity
+  - household wealth
+  - locational suitability
+  - spatial statistics
+  - GIScience
